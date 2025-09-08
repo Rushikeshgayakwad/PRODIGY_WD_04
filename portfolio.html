@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rusikesh Gayakwad | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --primary: #2d3436; --secondary: #0984e3;
+      --text: #2d3436; --background: #ffffff; --section-bg: #f5f6fa;
+    }
+    body { font-family: 'Roboto', sans-serif; color: var(--text); line-height: 1.6; }
+
+    /* Navbar */
+    nav { position: fixed; top: 0; width: 100%; background: var(--background);
+      padding: 1rem 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 1000; }
+    .nav-content { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: 'Poppins', sans-serif; font-size: 1.5rem; font-weight: 600; color: var(--primary); }
+    .nav-links { display: flex; gap: 2rem; }
+    .nav-links a { font-family: 'Lato', sans-serif; text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s ease; }
+    .nav-links a:hover { color: var(--secondary); }
+    .hamburger { display: none; font-size: 1.8rem; cursor: pointer; }
+    .mobile-menu { display: none; position: fixed; top: 0; right: -100%; width: 70%; height: 100%; background: var(--background); box-shadow: -2px 0 10px rgba(0,0,0,0.1); transition: right 0.3s ease; padding: 2rem; }
+    .mobile-menu.active { right: 0; }
+    .mobile-menu a { display: block; margin-bottom: 1.5rem; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+    .mobile-menu a:hover { color: var(--secondary); }
+
+    section { padding: 6rem 2rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* Hero */
+    #hero { min-height: 100vh; display: flex; align-items: center;
+      background: linear-gradient(135deg, var(--background) 0%, var(--section-bg) 100%); }
+    .hero-content { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .hero-text h1 { font-family: 'Poppins', sans-serif; font-size: 3.2rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary); }
+    .hero-text p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9; }
+    .btn { display: inline-block; padding: 1rem 2rem; background: var(--secondary); color: white; text-decoration: none; border-radius: 5px; font-family: 'Lato', sans-serif; font-weight: 500; transition: transform 0.3s ease; }
+    .btn:hover { transform: translateY(-2px); }
+
+    /* Profile Image */
+    .profile-img {
+      width: 250px; border-radius: 50%; object-fit: cover;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); display: block; margin: 0 auto;
+    }
+
+    /* About */
+    #about { background: var(--section-bg); }
+    .about-content { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; }
+    .section-title { font-family: 'Poppins', sans-serif; font-size: 2rem; margin-bottom: 1.5rem; color: var(--primary); }
+    ul { list-style: none; padding-left: 0; }
+    ul li { margin-bottom: 0.6rem; }
+
+    footer { background: var(--primary); color: white; padding: 2rem; text-align: center; }
+    footer a { color: white; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width:768px){
+      .hero-content, .about-content{grid-template-columns:1fr;}
+      .hero-text h1{font-size:2.2rem;}
+      .nav-links{display:none;}
+      .hamburger{display:block;}
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-content">
+      <div class="logo">Rusikesh Portfolio</div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Hi, I'm Rusikesh Gayakwad</h1>
+        <p>BCA student seeking an entry-level opportunity to utilize my technical and creative skills to develop impactful digital solutions.</p>
+        <a href="#about" class="btn">Know More</a>
+      </div>
+      <div class="hero-image">
+        <img src="rushya.jpg" alt="Profile Photo" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container about-content">
+      <div>
+        <h2 class="section-title">About Me</h2>
+        <p><strong>Career Objective:</strong> Seeking an entry-level opportunity to utilize my technical, creative skills gained during BCA degree to develop impactful digital solutions.</p>
+        <h3 class="section-title">Skills</h3>
+        <ul>
+          <li>Python</li>
+          <li>Using AI</li>
+          <li>Communication</li>
+        </ul>
+        <h3 class="section-title">Languages Known</h3>
+        <ul>
+          <li>English</li>
+          <li>Hindi</li>
+          <li>Kannada</li>
+          <li>Marathi</li>
+        </ul>
+        <h3 class="section-title">Hobbies & Interests</h3>
+        <ul>
+          <li>Photography & Videography</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Academic Qualification</h2>
+      <ul>
+        <li><strong>BCA (5th Sem)</strong> – KLE BK BCA College, Chikodi | Rani Channamma University, Belagavi | Pursuing (CGPA 7.54), 2025</li>
+        <li><strong>PUC</strong> – KLE College Shirguppi | KSEAB | 68%, 2023</li>
+        <li><strong>SSLC</strong> – Dr N.A Magadum Central Public School, Ankali | CBSE | 54%, 2021</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <ul>
+        <li>Python Essential 1 – Cisco Networking Academy (52h, 2025)</li>
+        <li>Frontend Development – Seminar Room Bengaluru (84h, 2023)</li>
+        <li>Full Stack Development – Seminar Room Bengaluru (98h, 2024)</li>
+        <li>DSA Using Python – Seminar Room Bengaluru (56h, 2025)</li>
+        <li>Responsive Web Design – FreeCodeCamp (300h, 2025)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer id="contact">
+    <div class="container">
+      <p><i class="fa-solid fa-phone"></i> Phone: +91 9606692383</p>
+      <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:rushiigayakwad111@gmail.com">rushiigayakwad111@gmail.com</a></p>
+      <p><i class="fa-brands fa-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/in/rushikeshgayakwad">linkedin.com/in/rushikeshgayakwad</a></p>
+      <p>© 2025 Rusikesh Gayakwad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => { mobileMenu.classList.toggle('active'); });
+    document.querySelectorAll('.mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => { mobileMenu.classList.remove('active'); });
+    });
+  </script>
+</body>
+</html>
